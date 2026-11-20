@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Shuvo-75&label=Profile%20Views&color=0077B5&style=flat-square" alt="Shuvo-75" />
+  <img src="https://komarev.com/ghpvc/?username=minusXzero&label=Profile%20Views&color=0077B5&style=flat-square" alt="minusXzero" />
 </p>
 
 ---
@@ -29,12 +29,12 @@
 
 | 🚀 My Top Languages | 📈 Overall Stats |
 | :--- | :--- |
-| ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Shuvo-75&layout=compact&langs_count=10&theme=radical) | ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Shuvo-75&show_icons=true&theme=radical) |
+| ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=minusXzero&layout=compact&langs_count=10&theme=radical) | ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=minusXzero&show_icons=true&theme=radical) |
 
 ---
 
 ### 🔥 Activity Streak
-![GitHub Streak](https://streak-stats.demolab.com?user=Shuvo-75&theme=radical)
+![GitHub Streak](https://streak-stats.demolab.com?user=minusXzero&theme=radical)
 
 ---
 
