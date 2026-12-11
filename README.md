@@ -29,7 +29,7 @@
 
 | 🚀 My Top Languages | 📈 Overall Stats |
 | :--- | :--- |
-| ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=minusXzero&layout=compact&langs_count=10&theme=radical) | ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=minusXzero&show_icons=true&theme=radical) |
+| ![Top Langs](https://github-readme-stats-fast.vercel.app/api/top-langs/?username=minusXzero&layout=compact&langs_count=10&theme=radical) | ![GitHub Stats](https://github-readme-stats-fast.vercel.app/api?username=minusXzero&show_icons=true&theme=radical) |
 
 ---
 
