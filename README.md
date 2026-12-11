@@ -3,13 +3,13 @@
 </div>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/shuvo75/"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=flat-square&logo=linkedin&logoColor=58A6FF" /></a>
-  <a href="https://www.credly.com/users/s-m-rakibul-hasan-shuvo/badges"><img src="https://img.shields.io/badge/Credly_Certifications-0D1117?style=flat-square&logo=credly&logoColor=FF6B6B" /></a>
-  <a href="https://tryhackme.com/p/minuszero"><img src="https://img.shields.io/badge/TryHackMe-0D1117?style=flat-square&logo=tryhackme&logoColor=88CC14" /></a>
-  <a href="https://ctftime.org/user/251614"><img src="https://img.shields.io/badge/CTFtime-0D1117?style=flat-square&logo=kalilinux&logoColor=EF4444" /></a>
-  <a href="https://codeforces.com/profile/byte_brain"><img src="https://img.shields.io/badge/Codeforces-0D1117?style=flat-square&logo=codeforces&logoColor=38BDF8" /></a>
-  <a href="https://www.codechef.com/users/byte_brain"><img src="https://img.shields.io/badge/CodeChef-0D1117?style=flat-square&logo=codechef&logoColor=D97706" /></a>
-  <a href="https://leetcode.com/u/Byte_Brain/"><img src="https://img.shields.io/badge/LeetCode-0D1117?style=flat-square&logo=leetcode&logoColor=F59E0B" /></a>
+  <a href="https://www.linkedin.com/in/shuvo75/"><img src="https://img.shields.io/badge/LinkedIn-161B22?style=flat-square&logoColor=58A6FF" /></a>
+  <a href="https://www.credly.com/users/s-m-rakibul-hasan-shuvo/badges"><img src="https://img.shields.io/badge/Credly_Certifications-161B22?style=flat-square&logo=credly&logoColor=FF6B6B" /></a>
+  <a href="https://tryhackme.com/p/minuszero"><img src="https://img.shields.io/badge/TryHackMe-161B22?style=flat-square&logo=tryhackme&logoColor=88CC14" /></a>
+  <a href="https://ctftime.org/user/251614"><img src="https://img.shields.io/badge/CTFtime-161B22?style=flat-square&logo=kalilinux&logoColor=EF4444" /></a>
+  <a href="https://codeforces.com/profile/byte_brain"><img src="https://img.shields.io/badge/Codeforces-161B22?style=flat-square&logo=codeforces&logoColor=38BDF8" /></a>
+  <a href="https://www.codechef.com/users/byte_brain"><img src="https://img.shields.io/badge/CodeChef-161B22?style=flat-square&logo=codechef&logoColor=D97706" /></a>
+  <a href="https://leetcode.com/u/Byte_Brain/"><img src="https://img.shields.io/badge/LeetCode-161B22?style=flat-square&logo=leetcode&logoColor=F59E0B" /></a>
 </p>
 
 ---
@@ -24,14 +24,14 @@
 ### 🛠️ Technical Stack & Security Tooling
 
 <p align="left">
-  <img src="https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=3776AB" />
-  <img src="https://img.shields.io/badge/C%2B%2B20-0D1117?style=for-the-badge&logo=c%2B%2B&logoColor=00599C" />
-  <img src="https://img.shields.io/badge/Bash-0D1117?style=for-the-badge&logo=gnubash&logoColor=4EAA25" />
-  <img src="https://img.shields.io/badge/SQL-0D1117?style=for-the-badge&logo=postgresql&logoColor=4169E1" />
-  <img src="https://img.shields.io/badge/Linux-0D1117?style=for-the-badge&logo=linux&logoColor=FCC624" />
-  <img src="https://img.shields.io/badge/Cisco_Networking-0D1117?style=for-the-badge&logo=cisco&logoColor=1BA0D7" />
-  <img src="https://img.shields.io/badge/Wireshark-0D1117?style=for-the-badge&logo=wireshark&logoColor=1679A7" />
-  <img src="https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=F05032" />
+  <img src="https://img.shields.io/badge/Python-161B22?style=for-the-badge&logo=python&logoColor=3776AB" />
+  <img src="https://img.shields.io/badge/C%2B%2B20-161B22?style=for-the-badge&logo=c%2B%2B&logoColor=00599C" />
+  <img src="https://img.shields.io/badge/Bash-161B22?style=for-the-badge&logo=gnubash&logoColor=4EAA25" />
+  <img src="https://img.shields.io/badge/SQL-161B22?style=for-the-badge&logo=postgresql&logoColor=4169E1" />
+  <img src="https://img.shields.io/badge/Linux-161B22?style=for-the-badge&logo=linux&logoColor=FCC624" />
+  <img src="https://img.shields.io/badge/Cisco_Networking-161B22?style=for-the-badge&logo=cisco&logoColor=1BA0D7" />
+  <img src="https://img.shields.io/badge/Wireshark-161B22?style=for-the-badge&logo=wireshark&logoColor=1679A7" />
+  <img src="https://img.shields.io/badge/Git-161B22?style=for-the-badge&logo=git&logoColor=F05032" />
 </p>
 
 ---
