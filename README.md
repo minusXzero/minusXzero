@@ -39,10 +39,11 @@
 ### 📊 GitHub Analytics
 
 <div align="center">
-  <img height="175" src="https://github-readme-stats-fast.vercel.app/api?username=minusXzero&show_icons=true&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=38BDF8&text_color=C9D1D9" />
-  <img height="175" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=minusXzero&layout=compact&langs_count=8&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" />
+  <img height="175" src="https://vercel.app" />
+  <img height="175" src="https://vercel.app" />
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=minusXzero&theme=github-dark-blue&hide_border=true&background=0D1117&ring=58A6FF&fire=38BDF8&currStreakLabel=58A6FF" />
+  <img src="https://demolab.com" />
 </div>
+
